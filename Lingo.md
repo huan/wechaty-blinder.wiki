@@ -1,4 +1,4 @@
-1. Learn
+### 1. Learn
 
 Learn all contacts profile photos in a group.
 
@@ -8,7 +8,7 @@ Learn all contacts profile photos in a group.
 
 If it found any face in the profile photo, will map the contact name to profile face.
 
-2. Name
+### 2. Name
 
 Name a face to a name.
 
@@ -16,7 +16,7 @@ Name a face to a name.
 /name <face id> <full name>
 ```
 
-3. Whois
+### 3. Whois
 
 List faces by a name.
 
